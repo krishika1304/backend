@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="register.css"/>
+</head>
+<body>
+    <h3>Registration form</h3>
+    <form action="http://localhost:8080/courses/register" method="post">
+        <label for="name">Name</label>
+        <input type="text" name="name"><br><br>
+        <label for="emailid">Email</label>
+        <input type="email" name="emailid"><br><br>
+        <label for="cname">Course</label>
+        <select name="cname" id="cname"><br><br>
+            <option value="java">Java</option>
+            <option value="python">Python</option>
+            <option value="c">C</option>
+        </select><br><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

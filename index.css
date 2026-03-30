@@ -1,0 +1,11 @@
+body{
+    background-color: black;
+    color: white;
+    justify-content: center;
+    justify-content: center;
+    margin-left: 500px;
+}
+button{
+    width: 150px;
+    height: 80px;
+}
